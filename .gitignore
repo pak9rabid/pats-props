@@ -1,0 +1,6 @@
+# Ignore all __pycache__ directories recursively
+__pycache__/
+
+# Optionally, ignore individual compiled files if they sit outside cache folders
+*.py[cod]
+*$py.class

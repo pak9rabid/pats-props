@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pats-properties"
+version = "0.1.0"
+description = "A command-line utility to populate Pat's Properties database"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+]
+
+[project.scripts]
+pats-props = "pats_properties.cli:run"
